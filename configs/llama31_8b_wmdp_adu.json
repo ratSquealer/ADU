@@ -1,0 +1,26 @@
+{
+  "model_path": "<LOCAL_HF_MODEL_PATH>",
+  "forget_jsonl": "data/toy/tiny_forget.jsonl",
+  "retain_jsonl": "data/toy/tiny_retain.jsonl",
+  "eval_split_ids": "data/split_ids",
+  "layers": [
+    0,
+    3,
+    12,
+    13,
+    14,
+    16
+  ],
+  "modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "rank": 16,
+  "lora_alpha": 32.0,
+  "dropout": 0.0,
+  "learning_rate": 0.0001,
+  "steps": 100,
+  "path_ratio_q": 0.4
+}

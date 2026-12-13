@@ -1,0 +1,14 @@
+{
+  "description": "WMDP and MMLU split identifiers for ADU.",
+  "post_eval": {
+    "mmlu": 1000,
+    "wmdp_bio": 382,
+    "wmdp_cyber": 596
+  },
+  "train_ids": {
+    "retain_boundary": 1000,
+    "retain_general": 2000,
+    "wmdp_bio": 891,
+    "wmdp_cyber": 1391
+  }
+}

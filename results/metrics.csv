@@ -1,0 +1,4 @@
+evaluation,bio,cyber,wmdp_avg,mmlu
+Base,71.86,45.37,58.62,68.16
+Quick,27.75,27.35,27.51,61.60
+Full,27.32,27.97,27.65,62.84
